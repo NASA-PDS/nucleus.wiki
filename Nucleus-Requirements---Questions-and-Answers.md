@@ -1,0 +1,68 @@
+## Actors
+
+* **Who are the Actors of the system (both human users and external systems)? Data Engineer, Data Consumer, Data Provider, Search Service?**
+
+## Nature of ETL
+
+* **Are these ETL processes Real time or Batch ETL?**
+
+## Directory Listener software
+
+* **It seems the Directory Listener software can triggers data pipelines. How does the Directory Listener software knows, when to trigger a pipelines?**
+
+* **How does it know that data is staged by Instrument Teams in the Mission Staging Area?**
+
+## Pipeline Triggers
+
+* **Other than the above trigger by the Directory Listener software, are there any other ways that these pipelines are triggered? Are those triggers Manual or automatic?**
+
+* **If automatically triggered, based on which events?**
+
+* **Are there any scheduled pipelines?**
+
+## Data communication Between Components
+
+* **Is there any preferred way to communicate data between components  (events, RESTful API calls) or is it up to the software design?**
+
+## Capacity, Availability, Performance and Load
+
+* **What is the usual size of a one unit of data to be processed?**
+
+* **What is the maximum data volume of a unit to be processed?**
+
+* **What is the maximum number of records to be processed per day?**
+
+* **What is the expected availability of the data pipelines? 24/7?**
+
+## AIMS
+
+In AIMS_Briefing_Work_Remaining.pptx, there are user selections to be made to select one of the following processing paths:
+  * On-premise 
+  * Cloud (ad-hoc)
+  * Cloud (pre-uploaded backups)
+
+* **Who or what process will make this selection?**
+
+
+## Generic Data Pipeline Features
+
+If Nucleus is going to be a generic data pipeline system:
+
+* **What are the sources to be supported from below source types:**
+  * Files: Then what are the file types to be supported?
+  * Records in databases: Then what are the databases to be supported?
+  * Data retrieved from RESTful APIs
+  * Data received as events (E.g.: Kafka events) 
+
+
+* **What are the destinations to be supported from below destination types:**
+  * Files: Then what are the file types to be supported?
+  * Records in databases: Then what are the databases to be supported?
+  * Data posted on RESTful APIs
+  * Data published as events (E.g.: Kafka events) 
+  * Elasticsearch
+
+
+## Scripting
+
+* **Any preferred programming languages for scripting?**

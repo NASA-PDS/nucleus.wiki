@@ -1,12 +1,13 @@
 ## Actors
 
-* **Who are the Actors of the system (both human users and external systems)? Data Engineer, Data Consumer, Data Provider, Search Service?**
+* **Who are the Actors of the system (both human users and external systems)? (Data Engineer, Data Consumer, Data Provider, Search Service?)**
 
 
 ## Nature of ETL
 
 * **Are these ETL processes Real time or Batch ETL?**
 
+* **If these ETL jobs are Batches, what is the definition/scope of a Batch?**
 
 ## Directory Listener software
 

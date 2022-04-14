@@ -1,17 +1,22 @@
 ## Actors
 
 * **Who are the Actors of the system (both human users and external systems)? (Data Engineer, Data Consumer, Data Provider, Search Service?)**
-
+Engineering Node and Discipline Node Data Engineers (or Operations Engineers depending on the context, but we can just group those together). These "Data Engineers" are responsible for the end-to-end data flow and management of the archive from receiving of the data from the data provider, validating the data received, ingesting the data into the Registry, releasing the data to the public, and pushing the data into the PDS deep archive at NSSDCA.
 
 ## Nature of ETL
 
 * **Are these ETL processes Real time or Batch ETL?**
+Nucleus should support both. Ideally the tools and services utilizing this pipeline would be robust enough to be run in parallel, however, we cannot make that assumption in the event we plug-in legacy tools and services.
 
 * **If these ETL jobs are Batches, what is the definition/scope of a Batch?**
+A batch should be defined within the particular plug-in module. For instance, for our current Validate, we found it worked best in batches of 100ish. But for other EN or DN components, they may require the entire data set to be batched in order to process the data.
+
+NOTE: I would consider real-time vs batch processing a should-have or could-have requirement, not a must-have. If Nucleus requires plug-in components be able to support real-time processing, then so be it.
 
 ## Directory Listener software
 
 * **It seems the Directory Listener software can trigger data pipelines. How can the Directory Listener software know, when to trigger a pipelines?**
+Not sure what this software is? 
 
 * **How can the Directory Listener software know that data is staged by the Instrument Teams in the Mission Staging Area?**
 

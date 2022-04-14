@@ -11,11 +11,9 @@
 
 ## Directory Listener software
 
-* **It seems the Directory Listener software can triggers data pipelines. How does the Directory Listener software knows, when to trigger a pipelines?**
+* **It seems the Directory Listener software can trigger data pipelines. How can the Directory Listener software know, when to trigger a pipelines?**
 
-
-* **How does it know that data is staged by Instrument Teams in the Mission Staging Area?**
-
+* **How can the Directory Listener software know that data is staged by the Instrument Teams in the Mission Staging Area?**
 
 
 ## Pipeline Triggers
@@ -28,13 +26,23 @@
 
 ## Data communication Between Components
 
-* **Is there any preferred way to communicate data between components  (events, RESTful API calls) or is it up to the software design?**
+* **Is there any preferred way to communicate data between components**
+
+   E.g.: 
+     * Through events
+     * RESTful API calls
+     * Through a file system 
+
+* **Or is it up to the software design to select the suitable data communication method as required?**
+
 
 ## Capacity, Availability, Performance and Load
 
 * **What is the usual size of a one unit of data to be processed?**
 
 * **What is the maximum data volume of a unit to be processed?**
+
+* **What is the average data volume of a unit to be processed?**
 
 * **What is the maximum number of records to be processed per day?**
 

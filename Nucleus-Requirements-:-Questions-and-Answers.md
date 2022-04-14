@@ -51,9 +51,10 @@
 ## AIMS
 
 In AIMS_Briefing_Work_Remaining.pptx, there are user selections to be made to select one of the following processing paths:
-  * On-premise 
-  * Cloud (ad-hoc)
-  * Cloud (pre-uploaded backups)
+
+    * On-premise 
+    * Cloud (ad-hoc)
+    * Cloud (pre-uploaded backups)
 
 * **Who or what process will make this selection?**
 
@@ -83,13 +84,13 @@ If Nucleus is going to be a generic data pipeline system:
 
 ## Extendability
 
-* **What are the expected ways add pluggable components to a data pipeline?
+* **What are the expected ways add pluggable components to a data pipeline?**
    * Through a user interface?
    * Through configuration files
 
 ## Security
 
-* **Should there be any user roles and permissions assigned for users/executors of the pipelines?
+* **Should there be any user roles and permissions assigned for users/executors of the pipelines?**
 
 * **If so, where do we maintain these user - role - permission mappings?**
 
@@ -99,11 +100,11 @@ If Nucleus is going to be a generic data pipeline system:
 
 * **What are backup requirements?**
 
-* *What are the data purging requirements?**
+* **What are the data purging requirements?**
 
 ## Logging and Auditing
 
-* What are the logging and auditing requirements?**
+* **What are the logging and auditing requirements?**
 
 ## Alerts
 

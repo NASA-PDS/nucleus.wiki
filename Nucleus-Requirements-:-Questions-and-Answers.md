@@ -102,6 +102,14 @@ If Nucleus is going to be a generic data pipeline system:
 
 * **What are the data purging requirements?**
 
+## Licensing 
+
+* **Are there any restrictions to select implementation technologies based on the software licenses? (Open Source vs Commercial Licenses)**
+
+## Deployment Setups
+
+* **What are deployment setup to be supported? (On-premise, Cloud etc.)**
+
 ## Logging and Auditing
 
 * **What are the logging and auditing requirements?**

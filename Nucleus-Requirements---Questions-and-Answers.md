@@ -2,15 +2,20 @@
 
 * **Who are the Actors of the system (both human users and external systems)? Data Engineer, Data Consumer, Data Provider, Search Service?**
 
+
 ## Nature of ETL
 
 * **Are these ETL processes Real time or Batch ETL?**
+
 
 ## Directory Listener software
 
 * **It seems the Directory Listener software can triggers data pipelines. How does the Directory Listener software knows, when to trigger a pipelines?**
 
+
 * **How does it know that data is staged by Instrument Teams in the Mission Staging Area?**
+
+
 
 ## Pipeline Triggers
 

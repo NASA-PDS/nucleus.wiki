@@ -80,3 +80,35 @@ If Nucleus is going to be a generic data pipeline system:
 ## Scripting
 
 * **Any preferred programming languages for scripting?**
+
+## Extendability
+
+* **What are the expected ways add pluggable components to a data pipeline?
+   * Through a user interface?
+   * Through configuration files
+
+## Security
+
+* **Should there be any user roles and permissions assigned for users/executors of the pipelines?
+
+* **If so, where do we maintain these user - role - permission mappings?**
+
+* **Should there be an authentication and authorization process?**
+
+## Backups
+
+* **What are backup requirements?**
+
+* *What are the data purging requirements?**
+
+## Logging and Auditing
+
+* What are the logging and auditing requirements?**
+
+## Alerts
+
+* **Should we send any alerts based on the completions status of data pipelines**?
+
+* **If so, which mechanisms should be used to send these alerts (E.g.: Email, text messages)?**
+
+
